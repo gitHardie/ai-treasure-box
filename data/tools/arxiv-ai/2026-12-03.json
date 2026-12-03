@@ -1,0 +1,698 @@
+{
+  "source": "arxiv-ai",
+  "source_name": "ArXiv AI Papers",
+  "collected_at": "2026-12-03T19:10:36.973062+00:00",
+  "mode": "discovery",
+  "fetch_limit": 30,
+  "count": 30,
+  "items": [
+    {
+      "name": "EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying",
+      "title": "EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying",
+      "url": "https://arxiv.org/abs/2612.04361v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04361v1",
+      "description": "Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external tracking or prescribed motion guidance. We propose EgoCo, a hierarchical framework that organizes navigation and coordination around the shared object using onboard LiDAR, proprioception, and inter-robot communication. A situation-centric planner selects object waypoints from egocentric perception through p",
+      "authors": [
+        "Qixin Xiao",
+        "Zhengjie Xu",
+        "Ye Li",
+        "Haochen Liu",
+        "Stella X. Yu"
+      ],
+      "categories": [
+        "cs.RO",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "arxiv_id": "2612.04361v1",
+      "published_at": "2026-12-02T18:59:55Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Grounded Policy Learning for Computer Use Agents",
+      "title": "Grounded Policy Learning for Computer Use Agents",
+      "url": "https://arxiv.org/abs/2612.04357v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04357v1",
+      "description": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given screen. We attribute this behavior to imitation learning on human demonstrations, in which nearly every action has its intended effect. The agent can therefore predict the next action from the instruction and its previou",
+      "authors": [
+        "Hyunseo Yang",
+        "Byungwoo Jeon",
+        "Jinheon Baek",
+        "Jinwoo Shin"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CV"
+      ],
+      "arxiv_id": "2612.04357v1",
+      "published_at": "2026-12-02T18:59:45Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
+      "title": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
+      "url": "https://arxiv.org/abs/2612.04353v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04353v1",
+      "description": "The Lipschitz constant of neural networks is widely used in robustness, control, generalization bounds, and training stability. As modern neural networks continue to scale, existing methods for Lipschitz estimation are either very time-consuming or overly loose. In this work, we focus on both fast and accurate Lipschitz estimation for large feedforward neural networks. We first reformulate the well-known semidefinite program (SDP) framework into an explicit recursive form, and introduce a key th",
+      "authors": [
+        "Hongbo Chen",
+        "Zihao Ren"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "math.OC"
+      ],
+      "arxiv_id": "2612.04353v1",
+      "published_at": "2026-12-02T18:59:21Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
+      "title": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
+      "url": "https://arxiv.org/abs/2612.04348v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04348v1",
+      "description": "Multi-horizon demand forecasting presents challenges related to temporal accuracy and cumulative demand volume estimation, even when forecasts are already available. This study proposes Double Conditioning Architecture (DCA), a hybrid and modular neural architecture designed to refine existing forecasts through double conditioning, volumetric adjustment, and deviation control relative to an external predictive signal. The evaluation involved nine heterogeneous datasets, three temporal partitions",
+      "authors": [
+        "Adolfo Gonzalez",
+        "Victor Parada"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CE"
+      ],
+      "arxiv_id": "2612.04348v1",
+      "published_at": "2026-12-02T18:59:02Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
+      "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
+      "url": "https://arxiv.org/abs/2612.04338v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04338v1",
+      "description": "Spatial reasoning remains challenging for frontier vision-language models (VLMs). Recent hand-designed harnesses substantially improve spatial reasoning, suggesting that much of the gap is procedural, not perceptual: the model often sees the right evidence but combines it wrongly. We study whether autonomous harness evolution, which has improved other reasoning-heavy tasks, can close this gap, and what it discovers when it does. In SpatialDarwin, a VLM coding agent evolves the spatial reasoning ",
+      "authors": [
+        "Shwetha Ram",
+        "Fabian Caba Heilbron",
+        "Pankaj Nathani"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "arxiv_id": "2612.04338v1",
+      "published_at": "2026-12-02T18:55:16Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Inferring cognitive profiles with cognition-conditioned deep inverse planning",
+      "title": "Inferring cognitive profiles with cognition-conditioned deep inverse planning",
+      "url": "https://arxiv.org/abs/2612.04336v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04336v1",
+      "description": "Bounded rationality proposes that humans think and act as best they can given limited cognitive resources. For example, to solve complex problems, people routinely engage in subtasking, in which they chain together solutions to simpler subtasks. But the boundedly rational solution to a task depends on a person's cognitive profile, the individual factors that determine what they find rewarding or cognitively effortful. This makes it hard to use bounded rationality to analyze human behavior in nat",
+      "authors": [
+        "Sounak Banerjee",
+        "Deepak Edakkattil Gopinath",
+        "Bonnie Yang",
+        "Emily Sumner",
+        "Guy Rosman"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.HC"
+      ],
+      "arxiv_id": "2612.04336v1",
+      "published_at": "2026-12-02T18:54:53Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "AfterMath: Predicting 3D World Motion from Human and Robot Actions",
+      "title": "AfterMath: Predicting 3D World Motion from Human and Robot Actions",
+      "url": "https://arxiv.org/abs/2612.04328v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04328v1",
+      "description": "Anticipating how the world will respond to our actions is a central aspect of physical intelligence. We study this problem through action-conditioned 3D point trajectory prediction: given an initial image, its 3D pointmap, and a sequence of intended human or robot motions, we predict how points in the scene will move. We present AfterMath, which repurposes a pretrained video diffusion backbone to forecast these trajectories in a single forward pass, without iterative denoising. On a single RTX P",
+      "authors": [
+        "Suyu Ye",
+        "Yash Jangir",
+        "Tianmin Shu",
+        "Homanga Bharadhwaj"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.RO"
+      ],
+      "arxiv_id": "2612.04328v1",
+      "published_at": "2026-12-02T18:50:23Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Actor-Critic Neural Control Barrier Functions for Metric Temporal Logic Tasks",
+      "title": "Actor-Critic Neural Control Barrier Functions for Metric Temporal Logic Tasks",
+      "url": "https://arxiv.org/abs/2612.04327v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04327v1",
+      "description": "Recent works have developed control barrier function (CBF) based methods for enforcing safety and temporal constraints in robotic systems. However, synthesizing feedback controllers for nonlinear systems under metric temporal logic specifications remains challenging, due to the stringent timing requirements in metric temporal logic. The problem is especially difficult when both the controller and the certificate for satisfying the formula must be learned from data. In this paper, we propose an A",
+      "authors": [
+        "Shubham Sanjeev Kolhe",
+        "Jie Fu"
+      ],
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "arxiv_id": "2612.04327v1",
+      "published_at": "2026-12-02T18:49:55Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Rebalance to Retrieve: Closed-Loop Semantic Supplementation for Image-Text Matching",
+      "title": "Rebalance to Retrieve: Closed-Loop Semantic Supplementation for Image-Text Matching",
+      "url": "https://arxiv.org/abs/2612.04324v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04324v1",
+      "description": "Image-text matching compares two representations tacitly assumed to describe the same content at comparable granularity. They usually do not: a caption names a handful of concepts while its image affords many more, or the reverse. We formalise this as semantic coverage imbalance and make it measurable. Our Coverage-Balance Estimator projects both modalities onto one shared dictionary of dynamic semantic atoms and combines a mass gap with a content gap. We instantiate the balance estimator using ",
+      "authors": [
+        "Guangyuan Dong",
+        "Xuanbo Su",
+        "Yufei Luo",
+        "Haodong Jing",
+        "Jiaye Lin"
+      ],
+      "categories": [
+        "cs.MM",
+        "cs.AI",
+        "cs.IR"
+      ],
+      "arxiv_id": "2612.04324v1",
+      "published_at": "2026-12-02T18:48:04Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
+      "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
+      "url": "https://arxiv.org/abs/2612.04323v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04323v1",
+      "description": "Why do some model traits become more common during RL training, and which training pressures drive these changes? Identifying the training pressures that make misaligned traits more common is crucial to develop principled interventions that address the root cause. We introduce Trait Selection Decomposition (TSD), a formal framework that describes these training pressures quantitatively. Quantitative measurements offer common ground for comparing and testing the qualitative arguments that current",
+      "authors": [
+        "Teun van der Weij",
+        "Paul M. Schindler",
+        "Joschka Braun",
+        "Gabriel Wu",
+        "Richard Qi"
+      ],
+      "categories": [
+        "cs.LG"
+      ],
+      "arxiv_id": "2612.04323v1",
+      "published_at": "2026-12-02T18:48:01Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "What the Judge Sees Decides What It Measures: Checking Training Labels with LLM Judges on Verifiable Financial QA",
+      "title": "What the Judge Sees Decides What It Measures: Checking Training Labels with LLM Judges on Verifiable Financial QA",
+      "url": "https://arxiv.org/abs/2612.04322v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04322v1",
+      "description": "LLM judges and model agreement are increasingly used as inexpensive substitutes for answer keys, yet it is often unclear what these signals actually measure. We study this question using 19,269 financial QA items whose reference answers can be verified by executing their calculations, together with constructed wrong answers. Five LLM judges score answer support and question determinacy. We find that what a judge sees can change the construct it measures. When the stated answer is visible, a ques",
+      "authors": [
+        "Jekaterina Novikova",
+        "Lovedeep Gondara",
+        "Sagarika Suresh",
+        "Jack Ji",
+        "Jithin Pradeep"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "arxiv_id": "2612.04322v1",
+      "published_at": "2026-12-02T18:47:52Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Unwrite: Deleting Records from Linear Attention Memory without Replay",
+      "title": "Unwrite: Deleting Records from Linear Attention Memory without Replay",
+      "url": "https://arxiv.org/abs/2612.04321v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04321v1",
+      "description": "Deleting a record read at inference time is important for language model assistants when a user has entered wrong or sensitive information. Softmax attention can drop the keys and values of the record, but linear attention mixes every token into fixed-size recurrent states without per-token entries. We identify two limitations of the existing remedies: (i) replay reprocesses everything read after the record, and (ii) cheaper remedies subtract a difference saved when the record is read and miss t",
+      "authors": [
+        "Yihao Qiao",
+        "Sihao Hu"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "arxiv_id": "2612.04321v1",
+      "published_at": "2026-12-02T18:47:33Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Generative Curriculum Learning",
+      "title": "Generative Curriculum Learning",
+      "url": "https://arxiv.org/abs/2612.04319v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04319v1",
+      "description": "Curriculum learning, training on data in a defined order rather than at random, has been frustratingly inconsistent for LLM pretraining despite its intuitive appeal, success in reinforcement learning, and ubiquity in human and animal learning environments. We start by implementing representative curriculum methods to confirm the inconsistency. We find, for example, that a method that helps by 6 percentage points (pp) on one corpus hurts by the same amount on another, and only uniform sampling is",
+      "authors": [
+        "Animesh Jha",
+        "Karthik Mohan",
+        "Haakon Mongstad",
+        "Maximilian Böther",
+        "Ties Robroek"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "arxiv_id": "2612.04319v1",
+      "published_at": "2026-12-02T18:46:04Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "AeroPartBench: Error Dilution and Cancellation in the Evaluation of Neural Aerodynamics",
+      "title": "AeroPartBench: Error Dilution and Cancellation in the Evaluation of Neural Aerodynamics",
+      "url": "https://arxiv.org/abs/2612.04313v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04313v1",
+      "description": "Neural aerodynamic predictors are ranked by whole-surface error. Surface averaging gives small components little weight (error dilution), and force integration cancels opposing local errors (error cancellation). A low global error can therefore conceal poor local predictions. We evaluate nine predictors on each of DrivAerStar and DrivAerML, scoring vehicle components on the original simulation surface and separating drag errors into net, regional, and cellwise levels. Across these evaluations, w",
+      "authors": [
+        "Peiyu Zang",
+        "Chenheng Xu",
+        "Yixin Zhu"
+      ],
+      "categories": [
+        "cs.LG"
+      ],
+      "arxiv_id": "2612.04313v1",
+      "published_at": "2026-12-02T18:41:56Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Counterfeit Agency and Counterfeit Assessment of Authorship on Both Sides of the Artifact in Frontline Encounters of the AI Kind",
+      "title": "Counterfeit Agency and Counterfeit Assessment of Authorship on Both Sides of the Artifact in Frontline Encounters of the AI Kind",
+      "url": "https://arxiv.org/abs/2612.04312v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04312v1",
+      "description": "Generative artificial intelligence (AI) pairs superhuman fluency with inscrutable failures of common sense and context. Building on the Quasi-Creature and the Uncanny Valley of Agency, we extend Robinson et al.'s counterfeit service encounter into creative work as Counterfeit Agency: a generative-AI system quietly steers conceptual production while creators' confidence in the outcome rises above what independent experts grant it. In an illustrative experiment (\"Move 78\"; 23 entrants, 14 complete",
+      "authors": [
+        "Mauricio Manhaes",
+        "Christine Miller",
+        "Nicholas Schroeder"
+      ],
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ],
+      "arxiv_id": "2612.04312v1",
+      "published_at": "2026-12-02T18:41:52Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Grab, Drop, Glue: Formalizing Deep Learning's Data Flows",
+      "title": "Grab, Drop, Glue: Formalizing Deep Learning's Data Flows",
+      "url": "https://arxiv.org/abs/2612.04311v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04311v1",
+      "description": "Deep learning models implement a mathematical function. Simple enough -- but these functions behave in a manner not found in other fields of mathematics, complicating a mathematical analysis. Functions are broadcast over additional axes, load parameters, save values for backpropagation, and in some cases have random aspects and are hence better described as Markov processes. Components are modules, and their composition captures all these dynamics at once. Indeed, models exhibit additional atypi",
+      "authors": [
+        "Vincent Abbott",
+        "Gioele Zardini"
+      ],
+      "categories": [
+        "cs.LG",
+        "math.CT"
+      ],
+      "arxiv_id": "2612.04311v1",
+      "published_at": "2026-12-02T18:41:42Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface",
+      "title": "Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface",
+      "url": "https://arxiv.org/abs/2612.04309v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04309v1",
+      "description": "Large language model (LLM) agents expose numerous attack surfaces, e.g., user messages, system prompts, tool outputs, environment states etc. Yet existing studies typically inject malicious prompts through only one specific surface or a limited combination of surfaces. These studies generally bind each malicious prompt to a fixed attack surface. In this paper, we systematically study how the attack surface affects success by delivering the same attack through different surfaces of an agent. We f",
+      "authors": [
+        "Md Touhidul Islam",
+        "Khan Thamid Hasan",
+        "Md Shah Imran Shovon",
+        "Alaena Jayden Flores",
+        "Mark Tehranipoor"
+      ],
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "arxiv_id": "2612.04309v1",
+      "published_at": "2026-12-02T18:40:59Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Permuted Evolutionary Tuning Improves Protein Language Modeling for Variant Effect Prediction",
+      "title": "Permuted Evolutionary Tuning Improves Protein Language Modeling for Variant Effect Prediction",
+      "url": "https://arxiv.org/abs/2612.04304v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04304v1",
+      "description": "Understanding and predicting protein fitness is central to basic biology and protein design. In nature, protein fitness landscapes are probed by random mutations, genetic drift, and selection. Experimentally, deep mutational scanning maps local fitness landscapes under controlled conditions. Protein language models provide a computational route for estimating hidden regions of these landscapes. Masked-token objectives are well suited for modeling amino acid substitutions, whereas insertions and ",
+      "authors": [
+        "Saar Shoer",
+        "Etowah Adams",
+        "Robert Steele",
+        "Mohammed AlQuraishi"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "q-bio.BM",
+        "q-bio.PE"
+      ],
+      "arxiv_id": "2612.04304v1",
+      "published_at": "2026-12-02T18:38:22Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Cadence: Regulating the Speculation Externality in LLM Serving",
+      "title": "Cadence: Regulating the Speculation Externality in LLM Serving",
+      "url": "https://arxiv.org/abs/2612.04294v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04294v1",
+      "description": "Speculative decoding (SD) speeds up LLM inference: a small model drafts several tokens, which the target model verifies in one pass. Speculating for mean throughput hides a cost: every request in a batch waits through the same decode step, so one request's draft tokens can lengthen the step for all, while only requests whose draft tokens are accepted are repaid. We call this shared cost the speculation externality: the step's latency beyond one autoregressive (AR) step, which generates one token",
+      "authors": [
+        "Swapnil Gandhi",
+        "Christos Kozyrakis"
+      ],
+      "categories": [
+        "cs.DC",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "arxiv_id": "2612.04294v1",
+      "published_at": "2026-12-02T18:31:39Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Cost-Dependent Decision Thresholds for Blocking Suspicious Transactions with Machine Learning",
+      "title": "Cost-Dependent Decision Thresholds for Blocking Suspicious Transactions with Machine Learning",
+      "url": "https://arxiv.org/abs/2612.04292v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04292v1",
+      "description": "The cost of approving a fraudulent transaction depends on its amount, whereas blocking and reviewing it entails an administrative expense that is also incurred for legitimate purchases. This asymmetry motivated a comparison between the fixed 0.5 cutoff, Bayes Minimum Risk (BMR), and a cost-weighted decision tree on the IEEE-CIS Fraud Detection dataset. The experiment used 432 features and selected LightGBM from eight configurations by means of two internal temporal training windows. Its Platt ca",
+      "authors": [
+        "Milton Alejandro Cuervo Ramirez",
+        "Oswald David Gutierrez Cortina",
+        "Diego Alejandro Rendon Suaza",
+        "Maria Bernarda Salazar Sanchez"
+      ],
+      "categories": [
+        "cs.LG"
+      ],
+      "arxiv_id": "2612.04292v1",
+      "published_at": "2026-12-02T18:30:12Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "PENNe: Enabling Quantum-Mechanical Accuracy at Biomolecular Scale",
+      "title": "PENNe: Enabling Quantum-Mechanical Accuracy at Biomolecular Scale",
+      "url": "https://arxiv.org/abs/2612.04288v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04288v1",
+      "description": "Accurate prediction of the energies and forces governing biomolecular interactions, which could enable accurate simulations of complex processes such as protein folding and drug-target binding, has long been a goal of computational chemistry and biophysics. In principle, these energies and forces could be calculated with high-accuracy quantum-mechanical (QM) methods, such as those based on coupled-cluster theory, but in practice the computational demands of these calculations make them intractab",
+      "authors": [
+        "Sebastian Dick",
+        "Peter Skopp",
+        "Alexander G. Donchev",
+        "Michael Bergdorf",
+        "Abhijit Raman"
+      ],
+      "categories": [
+        "physics.chem-ph",
+        "cs.LG"
+      ],
+      "arxiv_id": "2612.04288v1",
+      "published_at": "2026-12-02T18:26:12Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Free energy of single-layer neural networks: General bounds beyond convexity and an exact Gaussian-mixture formula",
+      "title": "Free energy of single-layer neural networks: General bounds beyond convexity and an exact Gaussian-mixture formula",
+      "url": "https://arxiv.org/abs/2612.04281v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04281v1",
+      "description": "We derive variational upper bounds on the free entropy of single-layer neural networks trained on Gaussian inputs, as the number of examples and weights grow in fixed proportion. The bounds cover bounded Lipschitz losses, including nonconvex losses, and hold uniformly over all deterministic weight priors supported on a sphere. By dividing weight space into thin shells, we extend the bounds to product priors and remove the radius cutoff under a tail condition. For Gaussian-mixture classification ",
+      "authors": [
+        "Francesco Camilli",
+        "Pierluigi Contucci",
+        "Federica Gerace",
+        "Emanuele Mingione"
+      ],
+      "categories": [
+        "cs.LG",
+        "cond-mat.dis-nn",
+        "math.PR",
+        "stat.ML"
+      ],
+      "arxiv_id": "2612.04281v1",
+      "published_at": "2026-12-02T18:22:24Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Catalytic P systems with one catalyst are computationally complete",
+      "title": "Catalytic P systems with one catalyst are computationally complete",
+      "url": "https://arxiv.org/abs/2612.04280v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04280v1",
+      "description": "We show that catalytic P systems with one membrane and a single catalyst, working in the maximally parallel mode and taking results from halting computations, generate every recursively enumerable set of vectors of natural numbers. This settles a question that has been open since two catalysts were shown to suffice, and it refutes the conjecture that one catalyst is not enough. The proof simulates no zero test. It combines a decrement that blocks on an empty counter, in the spirit of the known s",
+      "authors": [
+        "Petr Sosík"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.CC",
+        "cs.FL"
+      ],
+      "arxiv_id": "2612.04280v1",
+      "published_at": "2026-12-02T18:20:52Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "What Survives Preregistered Testing in Multi-Agent Handoffs?",
+      "title": "What Survives Preregistered Testing in Multi-Agent Handoffs?",
+      "url": "https://arxiv.org/abs/2612.04274v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04274v1",
+      "description": "A user tells an AI assistant that a one-week delivery delay is fine, or a packaging change is fine, but not both. An orchestrator splits the request across parallel subagents. Each part passes its own check, yet the merged plan can break the rule: accepted, but wrong. We tested which handoff designs keep such requirements in seven preregistered layers with over 8,000 workflows and nine models, scored exactly with no LLM judge. We varied whether subagents see the full request or a brief, whether ",
+      "authors": [
+        "Xiaobo Chen",
+        "Genliang Zhu",
+        "Ziyuan Wang",
+        "Chu Wang"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.MA"
+      ],
+      "arxiv_id": "2612.04274v1",
+      "published_at": "2026-12-02T18:13:56Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "PRiCE: A Two-Expert Hybrid Model for Outage Forecasting over Sensor Networks",
+      "title": "PRiCE: A Two-Expert Hybrid Model for Outage Forecasting over Sensor Networks",
+      "url": "https://arxiv.org/abs/2612.04273v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04273v1",
+      "description": "We study weather-induced power outage forecasting as inference over a heterogeneous sensor network, in which spatially distributed outage sensors aggregate customer interruptions and a separate meteorological sensor network supplies weather covariates. The aggregated outage counts are zero-inflated and bursty, and on this task recurrent baselines and autoregressive baselines with weather inputs are often outperformed by a trivial predictor that returns zero on every time step. We propose PRiCE (",
+      "authors": [
+        "Shourya Bose",
+        "Tomas Kaljevic",
+        "Yu Zhang"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "eess.SP"
+      ],
+      "arxiv_id": "2612.04273v1",
+      "published_at": "2026-12-02T18:13:48Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "This Is Not a Competition: Modeling Interactions Between Word Senses in a Diachronic Polysemy Dataset Using Replicator Dynamics",
+      "title": "This Is Not a Competition: Modeling Interactions Between Word Senses in a Diachronic Polysemy Dataset Using Replicator Dynamics",
+      "url": "https://arxiv.org/abs/2612.04264v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04264v1",
+      "description": "The relative frequencies of a word's senses change over time as a reflex of interactions between them. Although lexical semantic change has been extensively studied from both theoretical and, more recently, computational perspectives, the nature of interactions between individual word senses and how they evolve has not yet been systematically investigated. Here, we model this evolutionary interplay within the framework of Evolutionary Game Theory using replicator dynamics, a system of ordinary d",
+      "authors": [
+        "Michal Olbrich",
+        "Andreas Baumann"
+      ],
+      "categories": [
+        "cs.CL"
+      ],
+      "arxiv_id": "2612.04264v1",
+      "published_at": "2026-12-02T18:06:16Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Superlog Photon 1.0: Matching Frontier LLM Accuracy in Log Anomaly Detection at 65,000x Lower Latency on CPU",
+      "title": "Superlog Photon 1.0: Matching Frontier LLM Accuracy in Log Anomaly Detection at 65,000x Lower Latency on CPU",
+      "url": "https://arxiv.org/abs/2612.04258v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04258v1",
+      "description": "As AI-assisted development accelerates code churn, log templates and failure modes evolve too quickly for supervised anomaly detectors, which break down on unseen systems. 7B-8B LLM-based detectors transfer better but are too slow and expensive to run on GPUs over high-volume log streams, and existing cross-system methods rely on offline warm-up splits rather than adapting live. Meanwhile, LLM agents can now act as automated alert investigators that return triage feedback online, letting a fast ",
+      "authors": [
+        "Arseniy Shishaev",
+        "Nicolò Magnante"
+      ],
+      "categories": [
+        "cs.LG"
+      ],
+      "arxiv_id": "2612.04258v1",
+      "published_at": "2026-12-02T18:02:05Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Crashtral: A Foundation Model for Full-Vehicle Crash Simulation",
+      "title": "Crashtral: A Foundation Model for Full-Vehicle Crash Simulation",
+      "url": "https://arxiv.org/abs/2612.04257v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04257v1",
+      "description": "Explicit finite-element analysis is the main tool for assessing crash safety in vehicle development. Simulations reduce the need for physical crash tests, but they remain expensive. A single full-vehicle run takes hours or days on hundreds to thousands of CPU cores, and tens of thousands of virtual crash tests are needed before a new vehicle reaches production. AI models that approximate the solver output in seconds rather than hours would enable engineers to accelerate this development cycle by",
+      "authors": [
+        "Benjamin Holzschuh",
+        "Cristiana Diaconu",
+        "Yann Dreze",
+        "Louis Serrano",
+        "Maria Marchenko"
+      ],
+      "categories": [
+        "cs.LG",
+        "physics.comp-ph"
+      ],
+      "arxiv_id": "2612.04257v1",
+      "published_at": "2026-12-02T18:02:05Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Crowdsourced Multi-Jammer Tracking in Urban Canyons with Learned Detection and Random Finite Set Filtering",
+      "title": "Crowdsourced Multi-Jammer Tracking in Urban Canyons with Learned Detection and Random Finite Set Filtering",
+      "url": "https://arxiv.org/abs/2612.04249v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04249v1",
+      "description": "This paper addresses localization and tracking of an unknown number of moving jammers in urban areas from crowdsourced received signal strength (RSS) measurements, with focus on global navigation satellite system (GNSS) jammers. The problem combines four challenges: superposition of jammer signals at each sensor, signal propagation dominated by street canyons and building shadowing, sparse sensing, and an unknown number of jammers to estimate and associate over time. The proposed track-after-det",
+      "authors": [
+        "Mariona Jaramillo-Civill",
+        "Luis González-Gudiño",
+        "Tales Imbiriba",
+        "Pau Closas"
+      ],
+      "categories": [
+        "eess.SP",
+        "cs.LG"
+      ],
+      "arxiv_id": "2612.04249v1",
+      "published_at": "2026-12-02T17:56:32Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Machine Learning-Based Prediction of MaaS Availabilities for Sustainable, Intermodal Mobility",
+      "title": "Machine Learning-Based Prediction of MaaS Availabilities for Sustainable, Intermodal Mobility",
+      "url": "https://arxiv.org/abs/2612.04245v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04245v1",
+      "description": "This paper presents an approach to scalable machine learning (ML)-based data fusion and prediction of shared mobility, and its use in intermodal trip planning, to achieve highly reliable routing for sustainable, intermodal mobility options. The developed ML model is able to predict the availability of shared mobility vehicles in a mobility as a service (MaaS) setting, at fine spatial and temporal resolutions to within one or several meters of walking distance. This detailed prediction enables th",
+      "authors": [
+        "Uwe Zeltmann",
+        "Bastian Leferink",
+        "Reinhard Herzog",
+        "Tanja Plöger",
+        "Gabriel Wilkes"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.HC"
+      ],
+      "arxiv_id": "2612.04245v1",
+      "published_at": "2026-12-02T17:55:42Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    }
+  ]
+}
