@@ -1,0 +1,689 @@
+{
+  "source": "arxiv-ai",
+  "source_name": "ArXiv AI Papers",
+  "collected_at": "2026-12-09T03:06:20.793094+00:00",
+  "mode": "discovery",
+  "fetch_limit": 30,
+  "count": 30,
+  "items": [
+    {
+      "name": "SORU: Decoupled-Subtraction Unlearning for Text Sequences in Post-Activation Space",
+      "title": "SORU: Decoupled-Subtraction Unlearning for Text Sequences in Post-Activation Space",
+      "url": "https://arxiv.org/abs/2612.12945v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12945v1",
+      "description": "Machine unlearning aims to reduce the influence of specified training data on a trained model without retraining it from scratch. In text-sequence unlearning, directly optimizing the forget objective can degrade performance on general tasks, particularly when multiple sequences are processed in a single pass. SORU (Subspace Orthogonal Reorganization Unlearning) is introduced as a parameter-efficient framework that extends Task Arithmetic (TA) from fixed weight-space subtraction to adaptive decou",
+      "authors": [
+        "Kaichi Zou",
+        "Liang Liu",
+        "Zhu Meng",
+        "Zhicheng Zhao"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "arxiv_id": "2612.12945v1",
+      "published_at": "2026-12-08T11:07:58Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "SEAS: Sequential Evidence Accumulation with Anytime-Valid Stopping for Microscopic Waterfowl Down and Feather Classification",
+      "title": "SEAS: Sequential Evidence Accumulation with Anytime-Valid Stopping for Microscopic Waterfowl Down and Feather Classification",
+      "url": "https://arxiv.org/abs/2612.12943v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12943v1",
+      "description": "Quality grading in the down and feather industry depends on classifying waterfowl samples under the microscope. Classifying these microscopy images with a standard deep learning pipeline runs into two coupled challenges. First, image resizing discards the high-frequency detail that carries species-level information. Second, only a small subset of image regions contains diagnostic content. We present SEAS (Sequential Evidence Accumulation with anytime-valid Stopping), which reads an image in thre",
+      "authors": [
+        "Daewoong Kim",
+        "Haehyun Cho",
+        "Changhoon Kim"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "arxiv_id": "2612.12943v1",
+      "published_at": "2026-12-08T11:07:19Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Advancing broad learning through structured feature generation",
+      "title": "Advancing broad learning through structured feature generation",
+      "url": "https://arxiv.org/abs/2612.12941v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12941v1",
+      "description": "Deep neural networks achieve strong performance in big data scenarios, while requiring extensive iterative parameter optimization, making them inefficient and suboptimal in scarce data scenarios. Broad Learning System (BLS) has gained popularity as an efficient, effective, and incremental learning model. BLS relies on independent and identically distributed random feature generation. Although efficient, the literature has shown that this approach can lead to suboptimal and redundant representati",
+      "authors": [
+        "Mario Mallea",
+        "Àngela Nebot",
+        "Francisco Mugica"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "arxiv_id": "2612.12941v1",
+      "published_at": "2026-12-08T11:06:41Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Beyond the Calibration Window: Memory-Length-Aware State Pruning for Linear Attention",
+      "title": "Beyond the Calibration Window: Memory-Length-Aware State Pruning for Linear Attention",
+      "url": "https://arxiv.org/abs/2612.12939v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12939v1",
+      "description": "In linear attention, pruning channels from recurrent states reduces memory and decoding costs, but uniform pruning can severely degrade retrieval performance. We show that per-head capacity allocation substantially affects pruning quality and identify a limitation of Fisher importance estimates for the allocation: when measured within a finite calibration window, they underestimate the relative importance of heads whose memory lengths are long compared with the window. This calibration-window bi",
+      "authors": [
+        "Sangheon Lee",
+        "Hyuk-Jae Lee"
+      ],
+      "categories": [
+        "cs.LG"
+      ],
+      "arxiv_id": "2612.12939v1",
+      "published_at": "2026-12-08T11:06:17Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Sharp Minimax Regret for General Classes with Unbounded Weights",
+      "title": "Sharp Minimax Regret for General Classes with Unbounded Weights",
+      "url": "https://arxiv.org/abs/2612.12938v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12938v1",
+      "description": "In online learning, a learner sequentially predicts labels over $T$ rounds, incurring loss at each step. The \\emph{regret} measures the learner's total loss over $T$ rounds relative to the best expert from a given class. In this paper, we study the \\emph{minimax regret} with logarithmic loss for a \\textit{general class} of experts including probit function, under mild regularity conditions, but with \\textit{unbounded} $d$-dimensional weights, a regime that has received comparatively little atten",
+      "authors": [
+        "Michael Drmota",
+        "Philippe Jacquet",
+        "Wojciech Szpankowski"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.IT",
+        "math.CO"
+      ],
+      "arxiv_id": "2612.12938v1",
+      "published_at": "2026-12-08T11:05:54Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Syllable-based Tokenization Improves Robustness for Atypical Speech",
+      "title": "Syllable-based Tokenization Improves Robustness for Atypical Speech",
+      "url": "https://arxiv.org/abs/2612.12935v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12935v1",
+      "description": "Subword tokenizers for end-to-end speech recognition are commonly orthographic (i.e., byte-pair- or character-based) and reused across encoder/decoder sizes, while the use of phonologically-grounded (e.g., syllable-based) units and scaling effects remain underexplored. We fine-tune German wav2vec 2.0 encoder-only CTC models on read speech (i.e., Common Voice and Spoken Wikipedia) and evaluate both regular conversational and on six atypical speech corpora. The results suggest that phonological gr",
+      "authors": [
+        "Christopher Witzl",
+        "Tobias Bocklet",
+        "Korbinian Riedhammer"
+      ],
+      "categories": [
+        "cs.CL"
+      ],
+      "arxiv_id": "2612.12935v1",
+      "published_at": "2026-12-08T11:04:25Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Poisson-Kernel Attention Initialization for Sparse MoE Pretraining",
+      "title": "Poisson-Kernel Attention Initialization for Sparse MoE Pretraining",
+      "url": "https://arxiv.org/abs/2612.12933v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12933v1",
+      "description": "Sparse Mixture-of-Experts (MoE) architectures substantially improve language model scaling, but routed experts in shallow layers are observed to stop updating and shrink early in pretraining as expert sparsity grows under AdamW. We address this issue with a simple, hyperparameter-free multi-scale attention initialization based on the Poisson kernel. Given standard rotary attention, our method initializes rotary query-key biases via RoPE's frequency hierarchy into local-to-global lookback windows",
+      "authors": [
+        "Jiang Wu",
+        "Yutong Song",
+        "Hongbo Wang",
+        "Guanghe Cao",
+        "Jeff Lei Liang"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "arxiv_id": "2612.12933v1",
+      "published_at": "2026-12-08T11:03:15Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "VALLEY: Saddle-Free Quasi-Newton Search for Gravitational-Wave Detector Design",
+      "title": "VALLEY: Saddle-Free Quasi-Newton Search for Gravitational-Wave Detector Design",
+      "url": "https://arxiv.org/abs/2612.12932v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12932v1",
+      "description": "We present VALLEY, an efficient saddle-free quasi-Newton trust-region method for stiff, non-convex, differentiable objectives. VALLEY keeps a curvature model in eigendecomposed form, refines it with symmetric rank-one (SR1) updates, and discounts outdated curvature with a forgetting mechanism. It needs only one value-and-gradient query per step. Its damped step is Newton-like along stiff directions, gradient-like along soft ones, and descends along negative curvature. We applied VALLEY, with a p",
+      "authors": [
+        "Sebastian Ament"
+      ],
+      "categories": [
+        "math.OC",
+        "astro-ph.IM",
+        "cs.LG"
+      ],
+      "arxiv_id": "2612.12932v1",
+      "published_at": "2026-12-08T11:03:10Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Embodied Veto for Vision-Language-Action Policies: Training-Free Runtime Subtask Selection via Low-Level Trajectory Previews",
+      "title": "Embodied Veto for Vision-Language-Action Policies: Training-Free Runtime Subtask Selection via Low-Level Trajectory Previews",
+      "url": "https://arxiv.org/abs/2612.12911v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12911v1",
+      "description": "Runtime obstacles can make a robot's current subtask impossible to finish without a collision. Action-level steering keeps the language plan fixed and fails when the target itself is blocked, while external vision-language planners switch subtasks without checking the trajectory that the low-level policy will execute. We hypothesise that the motion a frozen vision-language-action (VLA) policy predicts for a subtask is enough to judge whether that subtask is feasible, and we test this with Embodi",
+      "authors": [
+        "Junn Jeh Tee",
+        "Huqing Shen",
+        "Chun Yuan"
+      ],
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "arxiv_id": "2612.12911v1",
+      "published_at": "2026-12-08T10:46:58Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "FrontierEcon: Can AI Agents Meet the Standards of Economics' Top Five Journals?",
+      "title": "FrontierEcon: Can AI Agents Meet the Standards of Economics' Top Five Journals?",
+      "url": "https://arxiv.org/abs/2612.12909v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12909v1",
+      "description": "We introduce FrontierEcon to evaluate whether AI agents can carry out empirical economics studies and support their conclusions with evidence. Economists and AI researchers built the benchmark from 30 studies published or released online in 2026 in five leading economics journals. Agents use a research brief and documented study data to fill in an Epistemic Research Tree (ERT). We evaluate eight systems across 1,603 primary checkpoints. With equal weight per study, GPT-6.2 Astra with Codex leads",
+      "authors": [
+        "Yi Duan",
+        "Haoran Zhang",
+        "Jingwen Wang",
+        "Fulin Guo",
+        "Bing Su"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "arxiv_id": "2612.12909v1",
+      "published_at": "2026-12-08T10:45:26Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Ermis Voice: Listening and Turn-Boundary Control for CPU-Based Telephone Voice Agents",
+      "title": "Ermis Voice: Listening and Turn-Boundary Control for CPU-Based Telephone Voice Agents",
+      "url": "https://arxiv.org/abs/2612.12906v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12906v1",
+      "description": "Running telephone voice agents on commodity CPUs requires resolving most turns locally without a cloud LLM. Because Ermis Voice handles 99.3% of caller turns in its local voice and decision layers -- cutting voice-layer compute cost to US$ 0.0002-0.0014/min on 16-vCPU AMD EPYC Turin servers -- task success is bounded by listening (recognising short answers and dictated data over degraded 8 kHz mu-law lines) and turn-boundary control (not cutting hesitations). Chasing raw response latency undermi",
+      "authors": [
+        "Lucas Rafael Stefanel Gris",
+        "Frederico Santos De Oliveira",
+        "Daniel Casanova",
+        "Beatriz Almeida Felício",
+        "Alef Iury Ferreira"
+      ],
+      "categories": [
+        "cs.CL",
+        "eess.AS"
+      ],
+      "arxiv_id": "2612.12906v1",
+      "published_at": "2026-12-08T10:43:56Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "When Solver Progress Outruns Selection in Self-Evolving Agents",
+      "title": "When Solver Progress Outruns Selection in Self-Evolving Agents",
+      "url": "https://arxiv.org/abs/2612.12902v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12902v1",
+      "description": "Self-evolving agents improve by rewriting the skills, prompts, memories, and workflows of the solver that generates candidate trajectories. On multi-candidate tasks with auditable environment feedback, we identify a Verification Plateau, in which oracle coverage keeps rising during solver evolution while realized accuracy lags behind. On AppWorld, the gap between them widens from 8.7 to 23.8 points over ten rounds. Replaying identical saved candidate pools through different verifiers traces this",
+      "authors": [
+        "ZhenDong Zhang",
+        "Ziqian Wang",
+        "Zhaorong Wang",
+        "Yu Jing",
+        "Zhen Shen"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.NE"
+      ],
+      "arxiv_id": "2612.12902v1",
+      "published_at": "2026-12-08T10:40:34Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Good Solutions Are Not Always Worth Expanding: Beyond Current-Front Selection in Pareto Rule-Set Search",
+      "title": "Good Solutions Are Not Always Worth Expanding: Beyond Current-Front Selection in Pareto Rule-Set Search",
+      "url": "https://arxiv.org/abs/2612.12901v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12901v1",
+      "description": "In add-only Pareto rule-set search, parents are commonly selected from the current front by hypervolume contribution (HVC), implicitly treating current contribution as a proxy for expansion value. For disjunctive precision-recall objectives, however, objective vectors omit coverage identities: objective-tied rule sets can respond differently to the same addition, and an existing dominance relation can reverse. We further show that no ranking based only on current objectives and the current front",
+      "authors": [
+        "Linge Li",
+        "Xuejun Cheng",
+        "Fanshuang Kong",
+        "Ningquan Weng"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "arxiv_id": "2612.12901v1",
+      "published_at": "2026-12-08T10:40:28Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "A Differentiable Polar Histogram Front End for Ultra-Lightweight Medical Image Classification",
+      "title": "A Differentiable Polar Histogram Front End for Ultra-Lightweight Medical Image Classification",
+      "url": "https://arxiv.org/abs/2612.12899v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12899v1",
+      "description": "Deploying deep learning for medical image classification is often constrained by the size of the networks that lead current benchmarks, yet many diagnostic cues are mostly local edges, texture and structures that need not be learned entirely from scratch. We investigate whether encoding this structure explicitly at the early stage allows a drastically smaller network to remain competitive. We propose the Differentiable Polar Histogram (PolarHist), a trainable front-end in which five learnable $3",
+      "authors": [
+        "Shaz Nazar Karumarot"
+      ],
+      "categories": [
+        "eess.IV",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "arxiv_id": "2612.12899v1",
+      "published_at": "2026-12-08T10:39:48Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "KDBoost: Probabilistic Boosting with Domain Kernels for Interpretable Scientific Prediction",
+      "title": "KDBoost: Probabilistic Boosting with Domain Kernels for Interpretable Scientific Prediction",
+      "url": "https://arxiv.org/abs/2612.12893v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12893v1",
+      "description": "Scientific datasets are often small, with only tens to hundreds of observations. Yet each observation typically pairs tabular covariates with a domain object that has a natural notion of similarity, such as a molecular structure, a spatial location, a gravitational waveform or a neural spike train. Flattening these objects into engineered features invites overfitting in small samples, while ignoring them sacrifices accuracy and leaves uncertainty estimates unaware of how far a query lies from th",
+      "authors": [
+        "Jonas Verhellen",
+        "Timothy De Deyn",
+        "Arnault-Quentin Vermillet",
+        "Albert J. Kooistra"
+      ],
+      "categories": [
+        "cs.LG"
+      ],
+      "arxiv_id": "2612.12893v1",
+      "published_at": "2026-12-08T10:35:03Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "The Radiant Dissent of Gradient Descent Methods",
+      "title": "The Radiant Dissent of Gradient Descent Methods",
+      "url": "https://arxiv.org/abs/2612.12891v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12891v1",
+      "description": "Optimization algorithms are often tailored to the geometric regularity assumed for the objective. However, the most favorable geometry for a problem may be unknown a priori. In this work, we design an accelerated optimization method for convex smooth objectives that adapts to the best of $k$ candidate geometries, up to logarithmic factors, while using only one gradient per iteration. We first design a comparator-adaptive optimistic online linear optimization algorithm for each geometry, of indep",
+      "authors": [
+        "David Martínez-Rubio",
+        "Francesco Orabona"
+      ],
+      "categories": [
+        "math.OC",
+        "cs.LG",
+        "stat.ML"
+      ],
+      "arxiv_id": "2612.12891v1",
+      "published_at": "2026-12-08T10:32:43Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Depth Is Not Enough: Compositional Generalization in Looped Transformers",
+      "title": "Depth Is Not Enough: Compositional Generalization in Looped Transformers",
+      "url": "https://arxiv.org/abs/2612.12889v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12889v1",
+      "description": "Compositional generalization requires reusing familiar operations in new combinations. For computations whose dependencies form a Directed Acyclic Graph (DAG), this involves both locating each operation's operands (syntax inference) and computing with them (syntax execution). Looped Transformers have demonstrated impressive generalization abilities by repeatedly applying a shared block, but it is unclear to what tasks they can generalize and why. In this work we introduce a task ladder, from pre",
+      "authors": [
+        "Quentin Guilhot",
+        "Hugh Blayney",
+        "Xiaowen Dong"
+      ],
+      "categories": [
+        "cs.LG"
+      ],
+      "arxiv_id": "2612.12889v1",
+      "published_at": "2026-12-08T10:31:53Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "RouteNAM: Source-Attributed Additive Probabilistic Forecasting on Dynamic Graphs",
+      "title": "RouteNAM: Source-Attributed Additive Probabilistic Forecasting on Dynamic Graphs",
+      "url": "https://arxiv.org/abs/2612.12883v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12883v1",
+      "description": "Forecasts on dynamic graphs, such as taxi pickups in city zones, air quality at monitoring stations, or electricity load, often feed decisions that depend on the full forecast distribution, not only on its mean. Users then need to know which past observations a forecast relied on and how each of them changed the distribution, for example whether it raised the expected value or narrowed the spread. Graph neural forecasters do not answer this directly: they mix past observations inside hidden stat",
+      "authors": [
+        "Julian Teusch",
+        "Sören Schleibaum",
+        "Monika Sester",
+        "Sven Hartmann"
+      ],
+      "categories": [
+        "cs.LG"
+      ],
+      "arxiv_id": "2612.12883v1",
+      "published_at": "2026-12-08T10:28:49Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Beyond Identifiability: A Multidimensional Dataset for Human-Perceived Privacy Sensitivity in Social Media Images",
+      "title": "Beyond Identifiability: A Multidimensional Dataset for Human-Perceived Privacy Sensitivity in Social Media Images",
+      "url": "https://arxiv.org/abs/2612.12857v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12857v1",
+      "description": "As artificial intelligence-oriented systems are increasingly used for privacy risk assessment and content moderation, a key challenge is whether they capture human-perceived privacy sensitivity beyond the visible identifiers. Existing privacy-aware approaches often focus on identifiability (e.g., faces or personal identifiers) while overlooking how location and behavioral context shape privacy judgments. To address this gap, we construct KoPSI (Korean Privacy Sensitivity Images), a dataset of 4,",
+      "authors": [
+        "Heeju Jeong",
+        "Hyeongjin Ahn",
+        "Eunil Park"
+      ],
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ],
+      "arxiv_id": "2612.12857v1",
+      "published_at": "2026-12-08T10:05:54Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "When Early Gains Mislead: Distributional Warmup, Checkpoints, and the Risk of Choosing a Training Regime",
+      "title": "When Early Gains Mislead: Distributional Warmup, Checkpoints, and the Risk of Choosing a Training Regime",
+      "url": "https://arxiv.org/abs/2612.12855v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12855v1",
+      "description": "Distributional warmup assigns random learning rates to network parameters for the first few epochs. Does a head start survive in the model we actually select? On tabular regression tasks we compare early, final, and validation-selected checkpoints. With rectified Adam (RAdam), tuned schemes reproducibly reduced early error relative to two shared-rate controls on fresh repetitions of familiar tasks; we did not establish a mean advantage at the final epoch. With Adam, a fixed gamma scheme beat the",
+      "authors": [
+        "Aleksandr M. Shtraukh-Adamsky",
+        "Vladimir M. Adamsky",
+        "Irina G. Voloshina"
+      ],
+      "categories": [
+        "cs.LG"
+      ],
+      "arxiv_id": "2612.12855v1",
+      "published_at": "2026-12-08T10:04:44Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "ProSPECT: Progress-State Consistency for Task Progress Tracking and Error Propagation Control in LLM Agents",
+      "title": "ProSPECT: Progress-State Consistency for Task Progress Tracking and Error Propagation Control in LLM Agents",
+      "url": "https://arxiv.org/abs/2612.12854v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12854v1",
+      "description": "Large language model (LLM)-based agents have demonstrated increasing capability in executing long-horizon tool-interaction tasks. However, existing agent supervision methods mainly rely on final task outcomes or explicit error detection, limiting their ability to determine whether intermediate actions genuinely advance the task before failures emerge. During execution, irrelevant actions, redundant exploration, and unverified action consequences may consume interaction budgets and allow local de",
+      "authors": [
+        "Tengda Guo",
+        "Qingyue Zhang",
+        "Shuocheng Hei",
+        "Juntian Huang",
+        "Shao-Lun Huang"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "arxiv_id": "2612.12854v1",
+      "published_at": "2026-12-08T10:04:38Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "XR and AI for Sustainable Building Renovation: An Integrated Measure-Model-Make Approach",
+      "title": "XR and AI for Sustainable Building Renovation: An Integrated Measure-Model-Make Approach",
+      "url": "https://arxiv.org/abs/2612.12850v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12850v1",
+      "description": "Sustainable renovation of existing buildings requires the integration of heterogeneous geometric, thermal, and sensor data with expert knowledge and physical renovation processes. This paper presents an approach combining Extended Reality (XR) and Artificial Intelligence (AI), structured around the stages Measure, Model, and Make. Multimodal building data are integrated into a digital twin that combines point clouds, meshes, computer-aided design (CAD) models, Gaussian splats, and spatial measur",
+      "authors": [
+        "Gottfried Hofmann",
+        "Albert Brandt",
+        "Daniel Ocks",
+        "Pascal Orovec",
+        "Simon Trost"
+      ],
+      "categories": [
+        "cs.HC",
+        "cs.AI",
+        "cs.RO"
+      ],
+      "arxiv_id": "2612.12850v1",
+      "published_at": "2026-12-08T10:00:39Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Which ELBO Do We Actually Use? On Posterior Factorizations in Variational Autoencoders with Gaussian Mixture Priors",
+      "title": "Which ELBO Do We Actually Use? On Posterior Factorizations in Variational Autoencoders with Gaussian Mixture Priors",
+      "url": "https://arxiv.org/abs/2612.12847v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12847v1",
+      "description": "Variational autoencoders with Gaussian mixture priors are a standard recipe for deep clustering. These models often factorize the variational posterior into a continuous and a discrete part, and the literature contains several ways of doing so. We do not propose a new model, but compare the objectives that are already in use. For one commonly used family of such factorizations we observe that the evidence lower bound (ELBO) decomposition, known for special cases of the family, can be generalized",
+      "authors": [
+        "Giuliano Taccogna",
+        "Jochen Fiedler",
+        "Claudia Redenbach"
+      ],
+      "categories": [
+        "cs.LG"
+      ],
+      "arxiv_id": "2612.12847v1",
+      "published_at": "2026-12-08T09:59:41Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "TopoLearner: Topological Continual Learning for Large Language Models",
+      "title": "TopoLearner: Topological Continual Learning for Large Language Models",
+      "url": "https://arxiv.org/abs/2612.12846v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12846v1",
+      "description": "Continual fine-tuning requires large language models to acquire new tasks while limiting catastrophic forgetting and training cost. Existing parameter-efficient methods reduce the number of trainable parameters but do not identify which pretrained components should remain stable across tasks. We introduce TopoLearner, a topology-guided continual learning framework that measures structural changes in attention projection matrices and uses them to guide sequential adaptation. TopoLearner represent",
+      "authors": [
+        "Abdulkadir Erol",
+        "Tran Gia Bao Ngo",
+        "Santu Karmaker",
+        "Cuneyt G. Akcora",
+        "Mubarak Shah"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "arxiv_id": "2612.12846v1",
+      "published_at": "2026-12-08T09:59:33Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Ultra-high-capacity and Stable Cathodes for Sodium-ion Batteries Discovered by Lifecycle-aware Active Learning",
+      "title": "Ultra-high-capacity and Stable Cathodes for Sodium-ion Batteries Discovered by Lifecycle-aware Active Learning",
+      "url": "https://arxiv.org/abs/2612.12839v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12839v1",
+      "description": "Sodium-ion batteries are widely regarded as one of the most promising next-generation energy-storage technologies, yet overcoming the long-standing trade-off between capacity and cycling stability remains a central challenge in multicomponent cathode design. Trial-and-error discovery is slow in this high-dimensional space, while composition-only screening and predictions based on static DFT-relaxed structures overlook the effects of synthesis conditions and cycling protocols. A lifecycle-aware a",
+      "authors": [
+        "Xuyu Dong",
+        "Biao Ran",
+        "Ye Wei",
+        "Yi Zhong",
+        "Mingwei Li"
+      ],
+      "categories": [
+        "cond-mat.mtrl-sci",
+        "cs.AI"
+      ],
+      "arxiv_id": "2612.12839v1",
+      "published_at": "2026-12-08T09:56:38Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+      "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+      "url": "https://arxiv.org/abs/2612.12838v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12838v1",
+      "description": "Large language model (LLM) agents can autonomously perform the research loop for hours, revising code, running experiments, and incorporating the results into the next revision. However, a loop that runs is not a loop that improves: an agent can increase the metric that it observes while producing a method that fails on unseen inputs. Existing evaluations largely assess whether an agent can complete a task from a specification, leaving open whether it can improve a method that already works such",
+      "authors": [
+        "Xinyu Ye",
+        "Kaiwen Xiong",
+        "Haoqin Tu",
+        "Siwei Han",
+        "Haonian Ji"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "arxiv_id": "2612.12838v1",
+      "published_at": "2026-12-08T09:56:35Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "LLM Sycophancy Follows Who Claims to Know, Not Who Is Judged to Know",
+      "title": "LLM Sycophancy Follows Who Claims to Know, Not Who Is Judged to Know",
+      "url": "https://arxiv.org/abs/2612.12830v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12830v1",
+      "description": "Language models are often sycophantic, abandoning correct answers when the user asserts different ones. Accounts attribute this to failing to judge who is credible or to weighing users by credibility like a rational listener. Both rest on the model's judgment of the user's credibility (credibility judgment), never measured alongside sycophancy. We pair a background sentence, from which the model infers whether the user knows the answer, with a claim stating certainty (``I guess'', ``I believe'' ",
+      "authors": [
+        "Jianfei Ma",
+        "Zhaoxin Feng",
+        "Emmanuele Chersoni",
+        "Si Chen"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "arxiv_id": "2612.12830v1",
+      "published_at": "2026-12-08T09:51:53Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Interruption Is Negative Help: A Saved-Effort Currency for Proactive Personalized Assistance",
+      "title": "Interruption Is Negative Help: A Saved-Effort Currency for Proactive Personalized Assistance",
+      "url": "https://arxiv.org/abs/2612.12824v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12824v1",
+      "description": "A proactive personal assistant can act before its user asks. It predicts the user's next steps and executes them first, and its value to the user is the effort it saves. But acting unasked has two effects at once. It helps, and it interrupts. A mispredicted step may leave the user with work to notice and undo it. Existing proactive methods decide from the assistant's side, by how likely its predicted step is to help. We decide from the user's side: help and interruption are counted in one curren",
+      "authors": [
+        "Yixin Su",
+        "Zhiyuan Ma",
+        "Bing Tian Dai",
+        "Yuhua Li",
+        "Yueguo Chen"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.HC"
+      ],
+      "arxiv_id": "2612.12824v1",
+      "published_at": "2026-12-08T09:44:40Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "RoboAct-WorldVLA: Reinforcing Action Generation with a Latent Action-Understanding World Model",
+      "title": "RoboAct-WorldVLA: Reinforcing Action Generation with a Latent Action-Understanding World Model",
+      "url": "https://arxiv.org/abs/2612.12818v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12818v1",
+      "description": "Vision-Language-Action (VLA) models have shown strong potential in robotic manipulation, but imitation-based training primarily encourages them to reproduce demonstrated actions. Such supervision does not explicitly require a model to capture the underlying action dynamics and interaction semantics. A policy may therefore lack intrinsic physical action understanding, generating motions that resemble demonstrations without assessing whether their consequences advance the task. In this regard, we ",
+      "authors": [
+        "Zhiyuan Zhang",
+        "Jiaming Liang",
+        "Yuxin He",
+        "Junyu Shi",
+        "Zhengjie Zhang"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.RO"
+      ],
+      "arxiv_id": "2612.12818v1",
+      "published_at": "2026-12-08T09:38:57Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "OPERA Technical Report",
+      "title": "OPERA Technical Report",
+      "url": "https://arxiv.org/abs/2612.12810v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12810v1",
+      "description": "Industrial recommendation feeds serving tens of millions of daily active users interleave heterogeneous content (product videos, short dramas, live streams, and ads) on one page. Conventional cascades decouple fine ranking from cross-source blending, redundantly re-scoring retained candidates across isolated pipelines while limiting re-ranking to a few dozen items per request. We present OPERA (One-Pass Estimation for Ranking and Allocation of Heterogeneous Content), a production redesign that u",
+      "authors": [
+        "Ge Fan",
+        "Chenyi Wang",
+        "Sitong Lu",
+        "Xinran Fan",
+        "Kai Meng"
+      ],
+      "categories": [
+        "cs.IR",
+        "cs.AI",
+        "cs.DC"
+      ],
+      "arxiv_id": "2612.12810v1",
+      "published_at": "2026-12-08T09:32:33Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    }
+  ]
+}
