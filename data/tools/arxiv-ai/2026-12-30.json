@@ -1,0 +1,687 @@
+{
+  "source": "arxiv-ai",
+  "source_name": "ArXiv AI Papers",
+  "collected_at": "2026-12-30T23:08:43.627452+00:00",
+  "mode": "discovery",
+  "fetch_limit": 30,
+  "count": 30,
+  "items": [
+    {
+      "name": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+      "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+      "url": "https://arxiv.org/abs/2612.47187v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47187v1",
+      "description": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapping the representations into a shared space and predicting their evolution with a single model. Yet the predictive functions best suited to these representations may differ considerably in their structure and inductive bias",
+      "authors": [
+        "Yuxuan Wu",
+        "Gus Xia"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "arxiv_id": "2612.47187v1",
+      "published_at": "2026-12-29T18:59:37Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Toner: Improving Muon and AdamW with Input Geometry",
+      "title": "Toner: Improving Muon and AdamW with Input Geometry",
+      "url": "https://arxiv.org/abs/2612.47176v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47176v1",
+      "description": "In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not explicitly account for this input geometry. We introduce Toner, a lightweight preconditioning rule that uses each layer's running input second moment to construct updates in transformed coordinates where layer inputs are better conditioned and map them back to the original weights. Applied to Muon (M",
+      "authors": [
+        "Mohamad Amin Mohamadi",
+        "Kaiyue Wen",
+        "Tianhao Wang",
+        "Zhiyuan Li"
+      ],
+      "categories": [
+        "cs.LG"
+      ],
+      "arxiv_id": "2612.47176v1",
+      "published_at": "2026-12-29T18:55:38Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching",
+      "title": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching",
+      "url": "https://arxiv.org/abs/2612.47173v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47173v1",
+      "description": "For a finite training set, the exact field of conditional flow matching, which networks approximate, memorises: its deterministic flow returns training examples almost surely. Which modifications of this field, by label noise, classifier-free guidance or compositional generation, move its endpoints off the training set? If every combined field gives all training examples positive weight, as under Gaussian label noise, then fixed positive mixtures and fixed affine combinations of two fields, guid",
+      "authors": [
+        "Khoi Tran",
+        "Minh-Khang Tran",
+        "Minh-Hieu Duong"
+      ],
+      "categories": [
+        "cs.LG",
+        "math.DS"
+      ],
+      "arxiv_id": "2612.47173v1",
+      "published_at": "2026-12-29T18:54:34Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
+      "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
+      "url": "https://arxiv.org/abs/2612.47170v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47170v1",
+      "description": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the evaluator's top pick is the best policy or what a wrong pick costs. We introduce a decision-level audit. It reports the pick, its selection regret (how much worse the pick is than the best policy under a human reference), and the uncertainty of both the regret and the reference. We apply it to eight ",
+      "authors": [
+        "Dongda Li",
+        "Senem Velipasalar"
+      ],
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "arxiv_id": "2612.47170v1",
+      "published_at": "2026-12-29T18:53:44Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods",
+      "title": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods",
+      "url": "https://arxiv.org/abs/2612.47169v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47169v1",
+      "description": "Self-supervised learning (SSL) aims to learn reusable representations. However, existing benchmarks, particularly for event-sequence data, provide limited evidence of how effectively the same pretrained encoder can serve multiple downstream tasks. The focus on individual domains also limits comparisons of SSL objectives across different types of sequential data. We introduce a benchmark spanning 12 datasets, four domains, and 42 dataset-task settings. Using this benchmark, we evaluate seven SSL ",
+      "authors": [
+        "Egor Surkov",
+        "Andrey Savochkin",
+        "Grigorii Gulii",
+        "Konstantin Sozykin",
+        "Dmitry Osin"
+      ],
+      "categories": [
+        "cs.LG"
+      ],
+      "arxiv_id": "2612.47169v1",
+      "published_at": "2026-12-29T18:53:31Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Poisson Limits of Bernoulli Bandits",
+      "title": "Poisson Limits of Bernoulli Bandits",
+      "url": "https://arxiv.org/abs/2612.47167v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47167v1",
+      "description": "We study Bernoulli bandits in the ``hard luck'' parameter regime, where the success probabilities are small across actions and contexts, and the time horizon scales inversely with the success probability level. In this regime, we show that the process-level dynamics of a broad class of randomized policies in a discrete-time Bernoulli bandit can be approximated by those of corresponding policies in a continuous-time Poisson bandit. In the limiting model, cumulative reward is driven by Poisson pro",
+      "authors": [
+        "Wenjia Ba",
+        "Lin Fan",
+        "Peter W. Glynn",
+        "J. Michael Harrison"
+      ],
+      "categories": [
+        "stat.ML",
+        "cs.LG"
+      ],
+      "arxiv_id": "2612.47167v1",
+      "published_at": "2026-12-29T18:52:23Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "url": "https://arxiv.org/abs/2612.47164v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47164v1",
+      "description": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through Adapt",
+      "authors": [
+        "Suhwan Choi",
+        "Jaeyoon Jung",
+        "Seonghu Jeon",
+        "Woojin Cheong",
+        "MinSeo Kim"
+      ],
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "arxiv_id": "2612.47164v1",
+      "published_at": "2026-12-29T18:51:40Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
+      "title": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
+      "url": "https://arxiv.org/abs/2612.47157v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47157v1",
+      "description": "Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal learning framework for classifying 14 thoracic conditions using chest X-rays, free-text radiology reports, and structured patient metadata from MIMIC-CXR-JPG, MIMIC-CXR, and MIMIC-IV. We systematically benchmark two embedding pipelines across seven federated aggregation strategies (FedAvg, SCAFFOLD, Fe",
+      "authors": [
+        "Deepti Gupta",
+        "Lulu Xie",
+        "Akshay Mhatre",
+        "Noujoud Nader",
+        "Lavanya Elluria"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "arxiv_id": "2612.47157v1",
+      "published_at": "2026-12-29T18:48:09Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Trojan Workers in Decentralized LLM Inference",
+      "title": "Trojan Workers in Decentralized LLM Inference",
+      "url": "https://arxiv.org/abs/2612.47153v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47153v1",
+      "description": "Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a central server or kill switch. Because the weights are public, a defender can join the swarm with a honeypot (Trojan) worker hosting one interior layer to quietly sabotage generated code. Prior work assumes peer-to-peer activation monitors easily catch fake workers. We test whether a Trojan worker can evade those monitors and still achieve de",
+      "authors": [
+        "Niccolò Ronchetti"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CR"
+      ],
+      "arxiv_id": "2612.47153v1",
+      "published_at": "2026-12-29T18:47:22Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Which Noise Levels Matter in Diffusion on Discrete Data? Learning and Sampling via Log-Sobolev Inequalities",
+      "title": "Which Noise Levels Matter in Diffusion on Discrete Data? Learning and Sampling via Log-Sobolev Inequalities",
+      "url": "https://arxiv.org/abs/2612.47148v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47148v1",
+      "description": "Diffusion models denoise data across many noise levels. Which levels must be learned accurately, and how do errors at different levels affect generation? We answer both questions for discrete sequences satisfying a discrete log-Sobolev inequality (LSI) with constant $C$. When scores come from a single model law, we prove that Gaussian score error at one low level can be exponentially small while model and data remain far apart, whereas integrating it over a finite band controls the KL divergence",
+      "authors": [
+        "Yi Han",
+        "Hai-Xiao Wang"
+      ],
+      "categories": [
+        "stat.ML",
+        "cs.LG",
+        "math.PR",
+        "math.ST"
+      ],
+      "arxiv_id": "2612.47148v1",
+      "published_at": "2026-12-29T18:44:15Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+      "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+      "url": "https://arxiv.org/abs/2612.47147v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47147v1",
+      "description": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter the prescribed motion. We observe that LLMs can write code not only to model a scene and its physical dynamics, but also to directly output the resulting RGB frames. Building on this observation, we int",
+      "authors": [
+        "Siyuan Ma",
+        "Ruotian Peng",
+        "Yuntian Wang",
+        "YuAn Wang",
+        "Yu Qi"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "arxiv_id": "2612.47147v1",
+      "published_at": "2026-12-29T18:44:12Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting",
+      "title": "uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting",
+      "url": "https://arxiv.org/abs/2612.47137v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47137v1",
+      "description": "Accurate energy load forecasting is essential for the reliable and cost-effective operation of modern power systems. The increasing availability of energy consumption data from distributed sources, such as smart meters and IoT devices, offers opportunities to improve forecasting accuracy. However, aggregating sensitive data for centralized model training raises privacy concerns. Federated learning (FL) addresses this challenge by enabling model training across distributed clients without sharing",
+      "authors": [
+        "Yohannis Kifle Telila",
+        "Dumindu Tissera",
+        "Katarina Grolinger"
+      ],
+      "categories": [
+        "cs.LG"
+      ],
+      "arxiv_id": "2612.47137v1",
+      "published_at": "2026-12-29T18:35:46Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Grounding Video Understanding in 4D Motion Evidence",
+      "title": "Grounding Video Understanding in 4D Motion Evidence",
+      "url": "https://arxiv.org/abs/2612.47136v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47136v1",
+      "description": "Despite recent advances in video understanding, vision-language models (VLMs) still struggle to understand and reason about motion. A key challenge is establishing how a scene changes across frames and connecting those dynamics to the objects and events referenced by a question. To address this challenge, we propose a training-free framework that grounds video understanding in motion evidence from a frozen 4D perception model. Our query grounding localizes the relevant objects over time, while o",
+      "authors": [
+        "Xuejun Zhang",
+        "Jiateng Liu",
+        "Jeonghwan Kim",
+        "Cheng Qian",
+        "Jiarui Yao"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "arxiv_id": "2612.47136v1",
+      "published_at": "2026-12-29T18:35:23Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models",
+      "title": "Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models",
+      "url": "https://arxiv.org/abs/2612.47121v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47121v1",
+      "description": "Large Language Models (LLMs) are widely used for distributed inference, where separate instances of the model, each serving their own users, such as LLM-powered devices across a hospital's wards or agents from a multi-agent system. Ideally, each of these instances needs safety guardrails trained centrally on labelled data. However, these data are often inaccessible across deployments due to privacy and data-sharing constraints and dedicated guard models are often too large to run alongside small",
+      "authors": [
+        "Akshit Srivastava",
+        "Pin-Yu Chen"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "arxiv_id": "2612.47121v1",
+      "published_at": "2026-12-29T18:27:29Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Neural networks in contact geometry",
+      "title": "Neural networks in contact geometry",
+      "url": "https://arxiv.org/abs/2612.47119v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47119v1",
+      "description": "This article introduces contact neural nets (ContNN) and proves they satisfy the universal approximation theorem in the space of (co-orientation preserving) contactomorphisms of $\\R^{2n+1}.$ It suffices to use two types of contact layers, each with a single hidden neuron (a fixed nonaffine single-variable function between two trainable affine maps). A forthcoming version of this article includes some applications. The article contains both a conventional proof and a Lean proof.",
+      "authors": [
+        "Mark Lowell",
+        "Kevin Sackel",
+        "Michael G. Sullivan"
+      ],
+      "categories": [
+        "stat.ML",
+        "cs.LG",
+        "math.SG"
+      ],
+      "arxiv_id": "2612.47119v1",
+      "published_at": "2026-12-29T18:27:17Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Stochastic Geometric-Based Modeling for Partial Offloading Task Computing in Edge-AI Systems",
+      "title": "Stochastic Geometric-Based Modeling for Partial Offloading Task Computing in Edge-AI Systems",
+      "url": "https://arxiv.org/abs/2612.47113v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47113v1",
+      "description": "This paper proposes a cooperative framework for resource allocation in multi-access edge computing (MEC) under a partial task offloading setting, addressing the joint challenges of learning performance and system efficiency in heterogeneous edge environments. In the proposed architecture, selected users act as edge servers (SEs) that collaboratively assist others alongside a central server (CS). A joint optimization problem is formulated to integrate model training with resource allocation while",
+      "authors": [
+        "Hamid Saeedi",
+        "Ali Nouruzi"
+      ],
+      "categories": [
+        "cs.DC",
+        "cs.AI",
+        "eess.SP"
+      ],
+      "arxiv_id": "2612.47113v1",
+      "published_at": "2026-12-29T18:25:06Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Widening Mathematics: On the Two Foci of Mathematics in the Age of AI",
+      "title": "Widening Mathematics: On the Two Foci of Mathematics in the Age of AI",
+      "url": "https://arxiv.org/abs/2612.47111v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47111v1",
+      "description": "It seems that a new pattern has been settling in mathematics: results obtained with AI models are announced together with a formal version for proof assistants, while academics and experts struggle reading the proofs and understanding them. Terence Tao describes this as a transition from scarcity to abundance of proofs. The ensuing debates - whether technical, institutional or epistemological - mostly seek new shared values and practices, while barely touching a prior unexpressed question: what ",
+      "authors": [
+        "Raffaele Marco Carbone",
+        "Marco D'Ambra"
+      ],
+      "categories": [
+        "math.HO",
+        "cs.AI",
+        "cs.CY"
+      ],
+      "arxiv_id": "2612.47111v1",
+      "published_at": "2026-12-29T18:23:06Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots",
+      "title": "EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots",
+      "url": "https://arxiv.org/abs/2612.47105v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47105v1",
+      "description": "Computer-use agents (CUAs) alternate between multimodal LLM calls and post-action waits for the graphical interface to update. Existing CUAs generate repetitive outputs during decoding and rely on fixed post-action delays, making them inefficient and leaving the GPU underutilized. To address these bottlenecks, we introduce EchoCUA, a lossless acceleration system that reuses earlier responses to accelerate decoding and repurposes post-action waits for speculative early inference. During decoding,",
+      "authors": [
+        "Xiangru Jian",
+        "Zhiang Wu",
+        "Lingwei Gu",
+        "Wei Pang",
+        "Jimmy Lin"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "arxiv_id": "2612.47105v1",
+      "published_at": "2026-12-29T18:18:49Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models",
+      "title": "Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models",
+      "url": "https://arxiv.org/abs/2612.47103v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47103v1",
+      "description": "Adverse drug events (ADEs) pose a significant challenge to patient safety and call for advanced methods to identify and extract them from clinical notes. We investigate two innovative approaches to improving ADE extraction. The first uses biomedical knowledge graphs to guide model training through embedding space mapping. The second uses GPT to augment the training data and thereby distill knowledge from a large language model (LLM). Extensive experiments on the 2018 n2c2 dataset demonstrate tha",
+      "authors": [
+        "Yu Geng",
+        "Li Liu",
+        "William K. Cheung"
+      ],
+      "categories": [
+        "cs.CL"
+      ],
+      "arxiv_id": "2612.47103v1",
+      "published_at": "2026-12-29T18:18:09Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture",
+      "title": "Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture",
+      "url": "https://arxiv.org/abs/2612.47086v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47086v1",
+      "description": "Most interpretability methods inspect language models through collections of local probes or single-behavior interventions, making it difficult to study how a model's entire latent space supports ongoing computation. We introduce Synthetic Corpus Callosum, a generative affine relay that connects the early layers of one frozen language model to the upper layers of another through a single static affine map $z_t = Wx_t + b$. Using strictly causal cross-tokenizer alignment and full-vocabulary outpu",
+      "authors": [
+        "Zida Liang",
+        "Wencai Ye",
+        "Wenjin Wu",
+        "Peng Jiang"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "arxiv_id": "2612.47086v1",
+      "published_at": "2026-12-29T18:10:01Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "False Witnesses: When Irrelevant Facts Change Transformer Answers",
+      "title": "False Witnesses: When Irrelevant Facts Change Transformer Answers",
+      "url": "https://arxiv.org/abs/2612.47085v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47085v1",
+      "description": "A true fact about the wrong entity can steer a transformer toward a wrong answer. We study this failure in a controlled two-step reasoning task that composes two independent random functions. The first maps the queried entity to an intermediate value, and the second maps this value to the final answer. An optional suggestion in the prompt proposes the intermediate value. We call a true first-step relation about another entity that matches an incorrect suggestion a false witness. Our equal-functi",
+      "authors": [
+        "Xianquan Yan",
+        "Kehan Liu",
+        "Hakan Akgün",
+        "Kenji Kawaguchi",
+        "Ching Hua Lee"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "arxiv_id": "2612.47085v1",
+      "published_at": "2026-12-29T18:09:46Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Rethinking Evaluation Awareness in LLMs: What are we Measuring?",
+      "title": "Rethinking Evaluation Awareness in LLMs: What are we Measuring?",
+      "url": "https://arxiv.org/abs/2612.47083v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47083v1",
+      "description": "Large language models can often recognise when they are being evaluated and deceptively `hide' their capabilities, undermining human oversight. Recent work monitors and steers this evaluation awareness (EA) with standard interpretability tools. However, such tools are only useful if EA benchmarks capture a representation that is disentangled from input confounds such as prompt register, concentrated for easy control, shared across benchmarks to generalise to unfamiliar environments, and causally",
+      "authors": [
+        "Darpan Aswal"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "arxiv_id": "2612.47083v1",
+      "published_at": "2026-12-29T18:08:07Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Shall be machined: A Framework for Reliable Generative AI over Industrial Governance Documentation",
+      "title": "Shall be machined: A Framework for Reliable Generative AI over Industrial Governance Documentation",
+      "url": "https://arxiv.org/abs/2612.47078v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47078v1",
+      "description": "A highly increasing interest for exploiting Generative AI has placed large language models (LLMs) at the center of many current solutions to a variety of information access and cognitive offloading tasks. Although these models seem to exhibit advanced capabilities in solving many of these needs, the limitations of LLMs sustain a comparable level of research interest. The implications of these drawbacks extend to domains of application where the strict quality of the predictions generated by LLMs",
+      "authors": [
+        "Dario Garigliotti",
+        "Bjarte Johansen",
+        "Jakob Vigerust Kallestad",
+        "Jan Arne Telle"
+      ],
+      "categories": [
+        "cs.CL"
+      ],
+      "arxiv_id": "2612.47078v1",
+      "published_at": "2026-12-29T18:06:09Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Discovering Efficient Formulas from Code World Models",
+      "title": "Discovering Efficient Formulas from Code World Models",
+      "url": "https://arxiv.org/abs/2612.47064v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47064v1",
+      "description": "Frontier coding agents increasingly build interactive three-dimensional worlds, games, and procedural videos as standalone single-file HTML programs in Three.js, WebGL2, and OpenGL Shading Language (GLSL). Without external asset files or precomputed lookup textures, these world modeling codes simulate classical, quantum, and relativistic physical laws directly at runtime. Yet when closed-form expressions are unknown or unstable in single-precision shaders, coding models fall back to coarse numer",
+      "authors": [
+        "Kai Ruan",
+        "Hao Sun"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "arxiv_id": "2612.47064v1",
+      "published_at": "2026-12-29T17:59:47Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding",
+      "title": "Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding",
+      "url": "https://arxiv.org/abs/2612.47059v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47059v1",
+      "description": "Speculative decoding accelerates large language model inference by pairing a lightweight drafter with parallel target verification. In long-context scenarios, high acceptance depends on distant context, creating a memory-context trade-off: O(1) sliding-window drafters discard long-range evidence, whereas full-history drafters maintain an O(L) key-value (KV) cache that crowds out concurrent GPU requests or requires host offloading. To resolve this trade-off, we introduce BIFOCAL, which keeps an O",
+      "authors": [
+        "Jikai Wang",
+        "Mingliang Zhang",
+        "Haolin Chu",
+        "Zixv Jiang",
+        "Tianyu Liu"
+      ],
+      "categories": [
+        "cs.CL"
+      ],
+      "arxiv_id": "2612.47059v1",
+      "published_at": "2026-12-29T17:56:38Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Unlocking Precomputation for Temporal Link Prediction",
+      "title": "Unlocking Precomputation for Temporal Link Prediction",
+      "url": "https://arxiv.org/abs/2612.47049v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47049v1",
+      "description": "A temporal graph model can retrieve a node's past interactions once and still spend most of its training time processing them repeatedly. We ask which comparisons between a query and its history can be computed once before fitting a predictor. LightTGL constructs node activity, pair history, indirect links, and attribute matches in chronological order and scores the full feature set with a boosted tree. Although expanding the feature set improves average ranking, it also reverses a fraction of c",
+      "authors": [
+        "Xiaoteng Fan",
+        "Meng Liu"
+      ],
+      "categories": [
+        "cs.LG"
+      ],
+      "arxiv_id": "2612.47049v1",
+      "published_at": "2026-12-29T17:54:43Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "Clew: Using Predicted Flag Effects to Reduce Code Size",
+      "title": "Clew: Using Predicted Flag Effects to Reduce Code Size",
+      "url": "https://arxiv.org/abs/2612.47047v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47047v1",
+      "description": "Compiled code is replicated on every machine that executes it, so each byte removed reduces the storage and transfer costs of every copy. To reduce code size, GCC provides -Oz, which applies the same optimization flags to all programs. A separate selection of flags for each program can reduce code size further. Autotuning performs this selection by search, but searching typically requires tens to hundreds of builds. Learned selectors avoid these builds. Trained on other programs, they adopt the ",
+      "authors": [
+        "Reza Sajjadinasab",
+        "Xiteng Yao",
+        "Sanjay Arora",
+        "Ulrich Drepper",
+        "Martin Herbordt"
+      ],
+      "categories": [
+        "cs.PL",
+        "cs.LG",
+        "cs.PF"
+      ],
+      "arxiv_id": "2612.47047v1",
+      "published_at": "2026-12-29T17:53:42Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker",
+      "title": "DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker",
+      "url": "https://arxiv.org/abs/2612.47046v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47046v1",
+      "description": "Dynamic benchmarking is an essential research direction in the evaluation of large language models (LLMs) to avoid data contamination. Although existing works have proposed LLM-based methods for dynamic benchmarking, a unified paradigm for performance comparison among different LLMs remains lacking, which hinders researchers from model selection for specific domains and tasks. To address this challenge, we propose a comprehensive evaluation suite called DyBenchEval, including a novel seed datase",
+      "authors": [
+        "Pei Ke",
+        "Jingye Wang",
+        "Maolin Sun",
+        "Lan Wang",
+        "Haitao Peng"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "arxiv_id": "2612.47046v1",
+      "published_at": "2026-12-29T17:53:27Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090",
+      "title": "ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090",
+      "url": "https://arxiv.org/abs/2612.47041v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47041v1",
+      "description": "Mistral 5 Nano is a 95.2B-parameter language model that needs 58 GB in native 4-bit precision--nearly twice the 32 GB memory of a consumer RTX 5090. Spilling weights to system RAM collapses speed to 3.3 tok/s. Yet shrinking the routed Mixture-of-Experts weights alone misses the bigger problem: 87.7% of the bytes read per token are non-MoE, while Python overhead, KV-cache growth, and recurrent-state rollback keep the GPU waiting. We present ZeroLattice, a standalone C++20 and CUDA engine that kee",
+      "authors": [
+        "Chafik Moucharaf",
+        "Ashish Gupta",
+        "Prayush Adhikari"
+      ],
+      "categories": [
+        "cs.NE",
+        "cs.CL",
+        "cs.DC"
+      ],
+      "arxiv_id": "2612.47041v1",
+      "published_at": "2026-12-29T17:50:29Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    },
+    {
+      "name": "TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting",
+      "title": "TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting",
+      "url": "https://arxiv.org/abs/2612.47039v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47039v1",
+      "description": "Trade-only continuous-time state space models (SSMs) offer O(1) streaming memory on irregular financial streams but miss multi-level limit order book (LOB) liquidity, oscillatory order-flow dynamics, bounded unseen-asset stability, and spread-crossing execution realism. We introduce TickSSM 4, a compact L2+trade model family (Nano 178.6K, Micro 389.0K, and Base 1.43M requiring 11.4 to 72.0 KB of O(1) FP32 state), built around four components: a scale-invariant 10-level L2 + book-delta (ΔB_t) spa",
+      "authors": [
+        "Anubhav Pandey"
+      ],
+      "categories": [
+        "q-fin.TR",
+        "cs.AI",
+        "cs.LG",
+        "q-fin.RM"
+      ],
+      "arxiv_id": "2612.47039v1",
+      "published_at": "2026-12-29T17:49:21Z",
+      "platform": [
+        "arxiv"
+      ],
+      "type": "paper"
+    }
+  ]
+}
